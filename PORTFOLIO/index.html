@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ansh Upadhyay | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">Ansh Upadhyay</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="home">
+      <div>
+        <h1>Hi, I’m Ansh Upadhyay.</h1>
+        <p class="lead">A B.Tech student learning to build websites with HTML, CSS and JavaScript.</p>
+        <button id="helloBtn" class="btn" type="button">Say hello</button>
+        <a class="btn outline" href="#projects">See my projects</a>
+        <p id="message" aria-live="polite"></p>
+      </div>
+      <!-- Put your photo in this folder with the name photo.jpg -->
+      <img class="photo" src="photo.jpg" alt="Photo of Ansh Upadhyay" onerror="this.onerror=null;this.src='avatar.svg'">
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a student from Indore who enjoys turning ideas into web pages. I am currently practising front-end development and want to build projects that solve everyday problems for students.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li><b>B.Tech, Computer Science</b><span>Indian Institute of Technology, 2025 – 2029</span></li>
+        <li><b>Class 12th</b><span>Shri Devanand Jain School, 2025</span></li>
+        <li><b>Class 10th</b><span>JMJ Navjeevan Convent School, 2023</span></li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>VS Code</li><li>GitHub</li><li>Problem solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article><h3>Student Registration Form</h3><p>A form with input fields, radio buttons, a course dropdown and a student table.</p></article>
+        <article><h3>College Webpage</h3><p>A styled page with a navigation menu, course boxes and hover effects.</p></article>
+        <article><h3>Simple Calculator</h3><p>Adds, subtracts, multiplies and divides two numbers using JavaScript.</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work on something together? Write to me.</p>
+      <p><a href="mailto:anshupadhyay@example.com">anshupadhyay0701@gmail.com</a></p>
+      <p><a href="https://github.com/ansh-upadhyay-void" target="_blank" rel="noopener">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/ansh-upadhyay-13ab02428?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>Made by Ansh Upadhyay</footer>
+  <script src="script.js"></script>
+</body>
+</html>
